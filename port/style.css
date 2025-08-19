@@ -1,0 +1,96 @@
+
+:root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #06b6d4;
+            --dark-bg: #0b183d;
+            --card-bg: #1e293b;
+            --text-primary: #0657a8;
+            --text-secondary: #94a3b8;
+            --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+            --text-tertitory:#64057b;
+            --test-white:white;
+           --test-black: black ;
+            
+            
+           
+}
+body{
+    height: 100vh;
+    background-color:var(--dark-bg);
+}
+.blue-bg{
+    background-color:var(--card-bg);
+}
+.text-color{
+    color: var(--secondary-color);
+    transition: transform 0.5s ease;
+}
+.nav-item>a{
+    color: var(--text-primary);
+    transition: transform 0.5s ease;
+}
+.nav-item>a:hover{
+    color: var(--test-white);
+    transform: translateY(-5px);
+}
+.text-color:hover{
+    color: var(--text-primary);
+    transform: translateY(-5px);
+
+}
+.container1{
+    color: var(--text-tertitory);
+}
+.btn{
+    color: var(--test-black);
+    border: 2px solid var(--test-black);
+    background-color: #64057b;
+
+}
+.text-gra{
+    color: var(--text-secondary);
+}
+.bg-btn1:hover{
+    
+    border: 2px solid var(--test-black);
+}
+.test:hover{
+    color: var(--test-black);
+}
+.txt1{
+    color: #64057b;
+}
+.txt1{
+    position: relative;
+    bottom: 100px;
+    text-align: center;
+}
+.about{
+    color:var(--text-tertitory);
+}
+.about-box{
+    color: var(--text-secondary);
+}
+.tech{
+    color: var(--text-tertitory);
+}
+.card{
+    background-color: var(--card-bg);
+}
+.fa-brands{
+color: var(--secondary-color);
+
+}
+.progress-bar{
+    background-color: var(--secondary-color);
+}
+.fa-brands{
+color: var(--secondary-color);
+
+}
+.fa-solid{
+color: var(--secondary-color);
+
+}
