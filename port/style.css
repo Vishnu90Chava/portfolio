@@ -94,3 +94,26 @@ color: var(--secondary-color);
 color: var(--secondary-color);
 
 }
+.bg{
+    background: var(--gradient-2);
+    height: 150Px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-text{
+    color: #94a3b8;
+}
+.badge{
+    color: var(--test-black);
+    background-color: #6366f1;
+    border-radius: 5px;
+    padding: 5px;
+}
+.card:hover {
+      transform: translate(5px);
+}
+.card{
+     transition: transform 0.3s ease;
+
+}
